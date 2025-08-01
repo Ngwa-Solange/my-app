@@ -32,7 +32,7 @@ const BloodStockChart = () => {
             y: counts,
             type: "scatter",
             mode: "lines+markers",
-            marker: { color: "#E74C3C" },
+            marker: { color: "#c90b34ff" },
           },
         ]}
         layout={{
